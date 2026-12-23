@@ -64,6 +64,11 @@ gha-dash caches aggressively to stay within GitHub's 5,000 requests/hour limit:
 
 ## Development
 
+The dependency-maintenance commands (`npm run update:ncu`, `npm run update`,
+and `npm run all`) require Node 22.22.2 or later in the 22.x line, Node
+24.15.0 or later in the 24.x line, or Node 26+. The dashboard and its
+regular build and test commands still support Node 20.
+
 ```bash
 git clone https://github.com/photostructure/gha-dash
 cd gha-dash
